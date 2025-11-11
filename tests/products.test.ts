@@ -17,7 +17,7 @@ describe("Products", () => {
     expect(res.data.length).toBeGreaterThan(0);
   });
 
-  it("GET /products/9999 returns object (real API behavior)", async () => {
+  it("GET /products/9 returns object (real API behavior)", async () => {
     const res = await axios.get(`${BASE_URL}/products/9`);
     expect(res.status).toBe(200);
     expect(typeof res.data).toBe("object");
